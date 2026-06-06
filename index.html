@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexWallet — Ваш крипто-баланс</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="wallet-card">
+        <!-- Верхняя панель баланса -->
+        <header class="wallet-header">
+            <div class="brand-row">
+                <span class="app-logo">💎 APEX<span>.W</span></span>
+                <span class="network-badge">Mainnet</span>
+            </div>
+            <div class="balance-block">
+                <p class="balance-label">Общий баланс</p>
+                <h1 class="balance-amount">$12,480.50</h1>
+                <p class="balance-change">▲ +4.8% за сегодня</p>
+            </div>
+        </header>
+
+        <!-- Кнопки быстрых действий -->
+        <section class="quick-actions">
+            <button class="action-btn">
+                <span class="btn-icon">📥</span>
+                <span class="btn-text">Получить</span>
+            </button>
+            <button class="action-btn">
+                <span class="btn-icon">📤</span>
+                <span class="btn-text">Отправить</span>
+            </button>
+            <button class="action-btn">
+                <span class="btn-icon">🔄</span>
+                <span class="btn-text">Обменять</span>
+            </button>
+        </section>
+
+        <!-- Список активов -->
+        <section class="assets-section">
+            <h3>Мои активы</h3>
+            
+            <div class="asset-list">
+                <!-- Bitcoin -->
+                <div class="asset-item">
+                    <div class="asset-info">
+                        <div class="coin-icon btc">₿</div>
+                        <div class="coin-meta">
+                            <h4>Bitcoin</h4>
+                            <p>0.24 BTC</p>
+                        </div>
+                    </div>
+                    <div class="asset-value">
+                        <h4>$10,250.00</h4>
+                        <p class="up">▲ 2.4%</p>
+                    </div>
+                </div>
+
+                <!-- Ethereum -->
+                <div class="asset-item">
+                    <div class="asset-info">
+                        <div class="coin-icon eth">Ξ</div>
+                        <div class="coin-meta">
+                            <h4>Ethereum</h4>
+                            <p>0.65 ETH</p>
+                        </div>
+                    </div>
+                    <div class="asset-value">
+                        <h4>$2,230.50</h4>
+                        <p class="down">▼ 1.1%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>GitHub Daily Commit #10</p>
+    </footer>
+
+</body>
+</html>
